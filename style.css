@@ -176,7 +176,7 @@
   .hero-card-sub { font-size: 0.85rem; color: var(--light-gray); margin-top: 0.4rem; }
 
   .hero-stats {
-    display: grid; grid-template-columns: 1fr 1fr;
+    display: grid; grid-template-columns: 1fr;
     gap: 1.2rem;
   }
 
@@ -417,7 +417,6 @@
 
   @media (max-width: 900px) {
     .hero { grid-template-columns: 1fr; padding-top: 7rem; }
-    .hero-stats { display: none; }
     .services-grid { grid-template-columns: 1fr 1fr; }
     .steps { grid-template-columns: 1fr 1fr; }
     .section-header { grid-template-columns: 1fr; gap: 1.5rem; }
